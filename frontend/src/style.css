@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap");
+:root{--bg:#eef1f4;--ink:#17212b;--mute:#5d6b79;--line:#cfd7de;--card:#fff;--acc:#0f7b6c;--bad:#c23b22}
+@media(prefers-color-scheme:dark){:root{--bg:#141a20;--ink:#e6ecf1;--mute:#97a5b3;--line:#2b3641;--card:#1b232b;--acc:#3fc2ad;--bad:#ff7a63}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 "Source Serif 4",serif}
+h1,h2,h3,button,.tab{font-family:"Bricolage Grotesque",sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:14px}
+h1{margin:0;font-size:2rem;letter-spacing:-.03em}h2{margin:28px 0 10px}
+.sub{color:var(--mute);margin:4px 0 0}
+button{background:var(--ink);color:var(--bg);border:0;padding:8px 14px;border-radius:4px;font-weight:700;cursor:pointer}
+button.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}button.bad{background:var(--bad);color:#fff}
+button:disabled{opacity:.5;cursor:wait}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+nav{display:flex;gap:6px;margin-top:16px}.tab{background:none;color:var(--mute);border-bottom:3px solid transparent;border-radius:0;padding:6px 10px}
+.tab.on{color:var(--ink);border-color:var(--acc)}
+.item{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);padding:14px 16px;margin:10px 0}
+.item.closed{border-left-color:var(--mute);opacity:.7}.item h3{margin:0 0 4px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+input,textarea{font:inherit;padding:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:4px;width:100%}
+input.num{width:120px}.pool{font-family:"Bricolage Grotesque";font-weight:700;color:var(--acc)}
+.msg{padding:10px 14px;margin:14px 0;border:1px solid var(--line);background:var(--card)}.msg.err{border-color:var(--bad);color:var(--bad)}
+table{width:100%;border-collapse:collapse;background:var(--card)}td,th{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
+.st{font-weight:700}.st.Accepted{color:var(--acc)}.st.Rejected{color:var(--bad)}
